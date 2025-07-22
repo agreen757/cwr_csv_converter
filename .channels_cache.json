@@ -1,0 +1,192 @@
+[
+  {
+    "id": "C06N7FP8P3L",
+    "name": "mpdm-adrian--lauren--jon-1",
+    "topic": "",
+    "purpose": "Group messaging with: @adrian @lauren @jon",
+    "memberCount": 3,
+    "mpim": true,
+    "im": false,
+    "private": true
+  },
+  {
+    "id": "D075S2H0A4V",
+    "name": "@googledrive",
+    "topic": "",
+    "purpose": "DM with Google Drive",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D074F13SMJ7",
+    "name": "@jirabot",
+    "topic": "",
+    "purpose": "DM with Jira",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D06MGRADG9H",
+    "name": "@lauren",
+    "topic": "",
+    "purpose": "DM with Lauren Ryan",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D06N5N7L6SU",
+    "name": "@jon",
+    "topic": "",
+    "purpose": "DM with Jon Baltz",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D06MGQWEFB5",
+    "name": "@adrian",
+    "topic": "",
+    "purpose": "DM with Adrian Green",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D06ME0Z1C4D",
+    "name": "@slackbot",
+    "topic": "",
+    "purpose": "DM with Slackbot",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D075S2H0A4V",
+    "name": "@googledrive",
+    "topic": "",
+    "purpose": "DM with Google Drive",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D074F13SMJ7",
+    "name": "@jirabot",
+    "topic": "",
+    "purpose": "DM with Jira",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D06MGRADG9H",
+    "name": "@lauren",
+    "topic": "",
+    "purpose": "DM with Lauren Ryan",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "C06MA9A9G94",
+    "name": "#general",
+    "topic": "",
+    "purpose": "This is the one channel that will always include everyone. It’s a great spot for announcements and team-wide conversations.",
+    "memberCount": 3,
+    "mpim": false,
+    "im": false,
+    "private": false
+  },
+  {
+    "id": "C06MKCCPKN0",
+    "name": "#new-biz-items",
+    "topic": "",
+    "purpose": "This channel is for everything #new-biz-items. Hold meetings, share docs, and make decisions together with your team.",
+    "memberCount": 3,
+    "mpim": false,
+    "im": false,
+    "private": false
+  },
+  {
+    "id": "C06UGFPN8SH",
+    "name": "#trolley",
+    "topic": "",
+    "purpose": "",
+    "memberCount": 3,
+    "mpim": false,
+    "im": false,
+    "private": false
+  },
+  {
+    "id": "D06N5N7L6SU",
+    "name": "@jon",
+    "topic": "",
+    "purpose": "DM with Jon Baltz",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D06MGQWEFB5",
+    "name": "@adrian",
+    "topic": "",
+    "purpose": "DM with Adrian Green",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "D06ME0Z1C4D",
+    "name": "@slackbot",
+    "topic": "",
+    "purpose": "DM with Slackbot",
+    "memberCount": 2,
+    "mpim": false,
+    "im": true,
+    "private": false
+  },
+  {
+    "id": "C06MGQWHBUK",
+    "name": "#random",
+    "topic": "",
+    "purpose": "This channel is for... well, everything else. It’s a place for team jokes, spur-of-the-moment ideas, and funny GIFs. Go wild!",
+    "memberCount": 3,
+    "mpim": false,
+    "im": false,
+    "private": false
+  },
+  {
+    "id": "C06N5T5MXHN",
+    "name": "#new-music",
+    "topic": "",
+    "purpose": "",
+    "memberCount": 3,
+    "mpim": false,
+    "im": false,
+    "private": false
+  },
+  {
+    "id": "C06N7FP8P3L",
+    "name": "mpdm-adrian--lauren--jon-1",
+    "topic": "",
+    "purpose": "Group messaging with: @adrian @lauren @jon",
+    "memberCount": 3,
+    "mpim": true,
+    "im": false,
+    "private": true
+  }
+]

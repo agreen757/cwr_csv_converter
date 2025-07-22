@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cwr-csv-converter"
+version = "0.1.0"
+description = "Convert Common Works Registration (CWR) files to CSV format"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "CWR CSV Converter Team", email = "support@cwrcsv.com"}]
+maintainers = [{name = "CWR CSV Converter Team", email = "support@cwrcsv.com"}]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Operating System :: OS Independent",
+]
+keywords = ["cwr", "csv", "music", "metadata", "cisac", "common works registration"]
+dependencies = [
+    "cwr-api>=0.0.40",
+    "click>=8.0.0",
+    "pandas>=1.5.0",
+    "pathlib2>=2.3.0",
+    "typing-extensions>=4.0.0"
+]
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/cwr_csv_converter"
+"Bug Reports" = "https://github.com/yourusername/cwr_csv_converter/issues"
+Source = "https://github.com/yourusername/cwr_csv_converter"
+
+[project.scripts]
+cwr-to-csv = "cwr_csv_converter.cli:main"
+cwr-validate = "cwr_csv_converter.cli:validate"
+cwr-info = "cwr_csv_converter.cli:info"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cwr_csv_converter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
