@@ -97,10 +97,15 @@ class NewCWRParser:
         }
 
     def _parse_transaction(self, line: str) -> Dict[str, Any]:
+        # NWR/REV columns 80-81 are the title language, before the work number.
+        work_number = line[81:95].strip()
         return {
             "transaction_type": line[:3],
             "work_title": line[19:79].strip(),
-            "work_id": line[79:93].strip(),
+            "language_code": line[79:81].strip(),
+            "work_id": work_number,
+            "submitter_work_n": work_number,
+            "iswc": line[95:106].strip(),
         }
 
     def extract_works(self, parsed_data: Dict[str, Any]) -> List[Dict[str, Any]]:
